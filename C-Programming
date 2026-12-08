@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main ()
+{
+    int current_year;
+    int born_year;
+    int age;
+
+    printf("Enter Current Year: ");
+    scanf("%d",&current_year);
+    printf("Enter Birth Year :  ");
+    scanf("%d",&born_year);
+    age = current_year - born_year ;
+    printf("Age : %d",age);
+}
